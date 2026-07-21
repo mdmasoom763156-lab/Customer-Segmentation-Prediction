@@ -1,0 +1,14 @@
+$ python test_project.py
+
+test_business_pdf_and_visual_evidence (__main__.Week11ProjectTests.test_business_pdf_and_visual_evidence) ... ok
+test_clustering_excludes_target (__main__.Week11ProjectTests.test_clustering_excludes_target) ... ok
+test_dataset_integrity (__main__.Week11ProjectTests.test_dataset_integrity) ... ok
+test_multiple_clustering_algorithms (__main__.Week11ProjectTests.test_multiple_clustering_algorithms) ... ok
+test_saved_models_score_raw_customer (__main__.Week11ProjectTests.test_saved_models_score_raw_customer) ... ok
+test_three_customer_segments (__main__.Week11ProjectTests.test_three_customer_segments) ... ok
+test_three_tuned_segment_models_and_metrics (__main__.Week11ProjectTests.test_three_tuned_segment_models_and_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.120s
+
+OK

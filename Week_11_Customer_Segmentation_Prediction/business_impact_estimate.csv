@@ -1,0 +1,4 @@
+Segment_ID,Segment_Name,Customers,Targeted_Top_Risk_Customers,Expected_Churners_In_Target_Group,Assumed_Save_Rate,Expected_Customers_Saved,Six_Month_Retained_Revenue,Estimated_Program_Cost,Illustrative_Net_Impact
+1,Premium At-Risk,174,35,28.56656212668083,0.15,4.284984319002124,3890.2760491603285,304.6758683053443,3585.600180854984
+2,Budget Steady,167,34,9.006363526935711,0.15,1.3509545290403566,586.4732014304607,189.54910671434868,396.924094716112
+3,Loyal Value,159,32,5.76,0.15,0.864,370.98,172.36599999999999,198.61400000000003

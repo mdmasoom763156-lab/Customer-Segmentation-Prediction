@@ -1,0 +1,37 @@
+Segment_ID,Segment_Name,Feature,Importance,Rank
+1,Premium At-Risk,Tenure,0.5339669225829475,1
+1,Premium At-Risk,MonthlyCharges,0.15191865505202887,2
+1,Premium At-Risk,TotalCharges,0.09020912731962778,3
+1,Premium At-Risk,Contract_Month-to-month,0.08603093452554335,4
+1,Premium At-Risk,Contract_One year,0.025211065333914172,5
+1,Premium At-Risk,Contract_Two year,0.02300425630997579,6
+1,Premium At-Risk,SeniorCitizen,0.01791554946773701,7
+1,Premium At-Risk,PaymentMethod_Electronic Check,0.01776339059419613,8
+1,Premium At-Risk,PaperlessBilling_No,0.0175173834696754,9
+1,Premium At-Risk,PaperlessBilling_Yes,0.014799702609445511,10
+1,Premium At-Risk,PaymentMethod_Credit Card,0.012729688636396836,11
+1,Premium At-Risk,PaymentMethod_Bank Transfer,0.008933324098511792,12
+2,Budget Steady,Tenure,0.4927616527260479,1
+2,Budget Steady,MonthlyCharges,0.10853480804800529,2
+2,Budget Steady,TotalCharges,0.08322505313271064,3
+2,Budget Steady,Contract_One year,0.07038533495089716,4
+2,Budget Steady,PaperlessBilling_No,0.060248704970232644,5
+2,Budget Steady,PaperlessBilling_Yes,0.04959519164320824,6
+2,Budget Steady,Contract_Month-to-month,0.04058308305198827,7
+2,Budget Steady,PaymentMethod_Credit Card,0.03562502603844823,8
+2,Budget Steady,PaymentMethod_Bank Transfer,0.019194569920992617,9
+2,Budget Steady,SeniorCitizen,0.015652659432776196,10
+2,Budget Steady,Contract_Two year,0.01487788846471725,11
+2,Budget Steady,PaymentMethod_Electronic Check,0.00931602761997561,12
+3,Loyal Value,Tenure,0.4334592018653199,1
+3,Loyal Value,TotalCharges,0.18068901342077545,2
+3,Loyal Value,Contract_Month-to-month,0.10973562511817962,3
+3,Loyal Value,MonthlyCharges,0.08083168696819926,4
+3,Loyal Value,Contract_One year,0.05182965470288325,5
+3,Loyal Value,PaymentMethod_Bank Transfer,0.04464310780718399,6
+3,Loyal Value,PaymentMethod_Electronic Check,0.02749990704594315,7
+3,Loyal Value,Contract_Two year,0.02433177827147639,8
+3,Loyal Value,SeniorCitizen,0.01805750331799731,9
+3,Loyal Value,PaperlessBilling_No,0.010374517391092821,10
+3,Loyal Value,PaymentMethod_Credit Card,0.010139011805583544,11
+3,Loyal Value,PaperlessBilling_Yes,0.008408992285365265,12
